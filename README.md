@@ -5,6 +5,15 @@ Backup of my [Pi](https://pi.dev) configuration.
 ## What's tracked
 
 - `settings.json` — core Pi settings (provider, model, UI prefs)
+- `skills/` — custom Pi skills
+
+## Skills
+
+Custom skills live under `~/.pi/agent/skills/<name>/SKILL.md` and are backed up in `skills/`.
+
+| Skill | Purpose |
+| --- | --- |
+| `local-dev-server` | Start/verify/stop a local static web server on Termux/Android with Node.js (no `python3` needed). Bundles `scripts/serve.js`; use it to preview a site via a localhost or LAN URL. |
 
 ## Not tracked (keep locally)
 
@@ -17,6 +26,7 @@ Backup of my [Pi](https://pi.dev) configuration.
 ```bash
 # Install Pi, then:
 cp settings.json ~/.pi/agent/settings.json
+cp -R skills/. ~/.pi/agent/skills/
 
 # Authenticate separately (keys are not in the repo):
 # e.g. `pi` then /login, or set provider env vars
