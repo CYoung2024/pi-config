@@ -1,0 +1,6 @@
+# Secrets and machine-local state
+auth.json
+sessions/
+models-store.json
+*.log
+.DS_Store
